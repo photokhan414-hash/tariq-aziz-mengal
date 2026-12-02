@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# ChatGPT Search discovery
+User-agent: OAI-SearchBot
+Allow: /
